@@ -25,11 +25,11 @@
     },
     "SecretFutureEQ4": {
       "name": "Secret Future EQ 4",
-      "version": "4.0.6",
+      "version": "4.0.7",
       "url": "https://secret-audio.com/plugins/future-eq-4/",
       "critical": false,
-      "notes": "A new look in grey, white and orange, a calmer light look and a compact band menu. Includes everything from 4.0.1 to 4.0.4. Install, then restart your DAW.",
-      "notes_de": "Neuer Look in Grau, Weiß und Orange, ein ruhigerer heller Look und ein kompaktes Band-Menü. Alles aus 4.0.1 bis 4.0.4 ist enthalten. Installieren, dann die DAW neu starten."
+      "notes": "Seven languages, calmer settings in all three tabs that open on click, and one even set of symbols at the top right. Includes everything from 4.0.1 to 4.0.6. Install, then restart your DAW.",
+      "notes_de": "Sieben Sprachen, ruhigere Einstellungen in allen drei Reitern, die sich erst per Klick öffnen, und gleichmäßige Symbole oben rechts. Alles aus 4.0.1 bis 4.0.6 ist enthalten. Installieren, dann die DAW neu starten."
     },
     "SVPEQ4": {
       "name": "Secret Future EQ 2",
