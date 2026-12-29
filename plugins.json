@@ -11,14 +11,14 @@
     "SecretDynamicsRelease": {
       "name": "Secret Dynamics",
       "version": "3.0.2",
-      "url": "https://secret-audio.com/plugins/dynamics/",
+      "url": "https://secret-audio.com/download/secret-dynamics/",
       "critical": false,
       "notes": "On Mac, switches such as Auto now react to the first click. Includes everything from 3.0.1: a new final touch for loudness and punch, plus Hold and Learn. Install, then restart your DAW."
     },
     "SecretAnalyser": {
       "name": "Secret Analyser",
       "version": "1.0.3",
-      "url": "https://secret-audio.com/plugins/analyser/",
+      "url": "https://github.com/zitrmb/secret-vip-updates/releases/download/secret-analyser-1.0.3/SecretAnalyser-d3c6165c.pkg",
       "critical": false,
       "notes": "Frequency numbers now sit below the display, unnamed tracks are numbered, clearer buttons at the top, full Look menu names and new interface colours in grey, black, white and orange.",
       "notes_de": "Frequenzzahlen stehen jetzt unter dem Messbild, Spuren ohne Namen werden nummeriert, klarere Knöpfe oben, volle Namen im Look-Menü und neue Oberflächenfarben in Grau, Schwarz, Weiß und Orange."
@@ -26,7 +26,7 @@
     "SecretFutureEQ4": {
       "name": "Secret Future EQ 4",
       "version": "4.0.7",
-      "url": "https://secret-audio.com/plugins/future-eq-4/",
+      "url": "https://secret-audio.com/download/",
       "critical": false,
       "notes": "Seven languages, calmer settings in all three tabs that open on click, and one even set of symbols at the top right. Includes everything from 4.0.1 to 4.0.6. Install, then restart your DAW.",
       "notes_de": "Sieben Sprachen, ruhigere Einstellungen in allen drei Reitern, die sich erst per Klick öffnen, und gleichmäßige Symbole oben rechts. Alles aus 4.0.1 bis 4.0.6 ist enthalten. Installieren, dann die DAW neu starten."
@@ -34,7 +34,7 @@
     "SVPEQ4": {
       "name": "Secret Future EQ 2",
       "version": "2.0.1",
-      "url": "https://plugins.secret.vip/download/",
+      "url": "https://secret-audio.com/download/secret-future-eq-2/",
       "critical": false,
       "notes": "New: Feedback button to report a bug or request a feature. Fixed: Audio Unit now reports version 2.0.1."
     },
