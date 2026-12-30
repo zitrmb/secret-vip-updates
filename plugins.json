@@ -10,10 +10,10 @@
     },
     "SecretDynamicsRelease": {
       "name": "Secret Dynamics",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "url": "https://secret-audio.com/download/secret-dynamics/",
       "critical": false,
-      "notes": "On Mac, switches such as Auto now react to the first click. Includes everything from 3.0.1: a new final touch for loudness and punch, plus Hold and Learn. Install, then restart your DAW."
+      "notes": "Fixed: A click right as the window opened could change saved settings. Clicks now register while the music is playing. Secret Dynamics no longer stays silent after an error in another plug-in. The text now looks right without internet, too. Install, then restart your DAW."
     },
     "SecretAnalyser": {
       "name": "Secret Analyser",
